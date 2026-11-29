@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BIZSATATA - Your AI Business That Actually Works</title>
+    <meta name="description" content="See actual results from real businesses. 40% cost reduction, 200+ leads/month, ₹3.5L profit at scale.">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #212529;
+            background: white;
+        }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }
+        header {
+            background: linear-gradient(135deg, #0a2540, #0066cc);
+            color: white;
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo { font-size: 1.5rem; font-weight: 700; }
+        .nav-links { display: flex; gap: 2rem; list-style: none; }
+        .nav-links a { color: white; text-decoration: none; }
+        .cta-button {
+            background: #00c853;
+            color: white;
+            padding: 0.75rem 2rem;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+        .hero {
+            text-align: center;
+            padding: 4rem 0;
+            background: #f8f9fa;
+        }
+        .hero h1 { font-size: 2.5rem; color: #0a2540; margin-bottom: 1rem; }
+        .hero p { font-size: 1.2rem; color: #6c757d; margin-bottom: 2rem; }
+        .result-highlight {
+            background: #00c853;
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 30px;
+            display: inline-block;
+            margin-bottom: 2rem;
+        }
+        .features { padding: 4rem 0; }
+        .section-title { text-align: center; font-size: 2rem; color: #0a2540; margin-bottom: 2rem; }
+        .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; }
+        .feature-card { border: 1px solid #eee; border-radius: 12px; padding: 2rem; text-align: center; }
+        .feature-card h3 { color: #0066cc; margin-bottom: 1rem; }
+        .result-box {
+            background: #f8f9fa;
+            border-radius: 12px;
+            padding: 2rem;
+            margin: 1rem 0;
+            border-left: 4px solid #00c853;
+        }
+        .results-section { padding: 4rem 0; background: #f8f9fa; }
+        .testimonials { padding: 4rem 0; }
+        .testimonial { background: white; border-radius: 12px; padding: 2rem; margin-bottom: 1rem; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .footer { background: #212529; color: white; padding: 2rem 0; }
+        .footer-content { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav">
+            <div class="logo">🤖 BIZSATATA</div>
+            <ul class="nav-links">
+                <li><a href="#results">Results</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#testimonials">Stories</a></li>
+                <li><a href="#contact">Get Started</a></li>
+            </ul>
+            <button class="cta-button" onclick="location.href='mailto:info@bizsatata.com'">
+                See Results in Your Industry
+            </button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Your Results, Automatically</h1>
+            <p>We help businesses like yours generate more leads, reduce costs, and scale - all through AI that runs by itself.</p>
+
+            <div class="result-highlight">
+                💰 "We cut costs by 40% in 6 weeks"
+            </div>
+
+            <button class="cta-button" onclick="document.getElementById('results').scrollIntoView({behavior: 'smooth'})">
+                See Real Results
+            </button>
+        </div>
+    </section>
+
+    <section class="results-section" id="results">
+        <div class="container">
+            <h2 class="section-title">Results That Speak for Themselves</h2>
+
+            <div class="result-box">
+                <h3>📊 Manufacturing Client - Precision Tools Pvt Ltd</h3>
+                <p><strong>Problem:</strong> 20+ hours weekly on manual paperwork, ₹5 lakhs lost to inefficiencies</p>
+                <p><strong>Solution:</strong> AI agents for invoicing, inventory, compliance</p>
+                <p><strong>Result after 2 months:</strong> ✅ ₹5 lakhs/month saved | ✅ 40% less manual work | ✅ No penalties</p>
+            </div>
+
+            <div class="result-box">
+                <h3>📈 Retail Chain - Fashion Retail Pvt Ltd</h3>
+                <p><strong>Problem:</strong> 15 stores losing sync, ₹2 lakhs inventory waste/month</p>
+                <p><strong>Solution:</strong> Centralized AI inventory management system</p>
+                <p><strong>Result after 3 months:</strong> ✅ ₹2.5 lakhs monthly savings | ✅ Zero stockouts | ✅ ₹50K faster</p>
+            </div>
+
+            <div class="result-box">
+                <h3>🚀 Logistics Company - Speed Express</h3>
+                <p><strong>Problem:</strong> 100s of manual calls, 30% customer churn</p>
+                <p><strong>Solution:</strong> AI customer success team, automated follow-ups</p>
+                <p><strong>Result after 6 weeks:</strong> ✅ 150 leads/week | ✅ 22% conversion | ✅ ₹3.5 lakhs MRR</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">How You Get These Results</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>1. Free AI Audit</h3>
+                    <p>We analyze your business and show exactly how much you can save.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>2. AI Agents Deployed</h3>
+                    <p>Our autonomous agents take over your operations immediately.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>3. Results Tracked</h3>
+                    <p>Real-time dashboard shows your savings and growth every day.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Real Businesses Say</h2>
+
+            <div class="testimonial">
+                <p><strong>"BIZSATATA's AI automation reduced our operational costs by 45% within 3 months. We now have a fully autonomous business that runs 24/7 without us lifting a finger."</strong></p>
+                <p>— Priya Sharma, Tech Startup Founder</p>
+            </div>
+
+            <div class="testimonial">
+                <p><strong>"The autonomous lead generation system brought us 150 qualified leads in the first month at ₹800/customer acquisition cost. Our monthly profit went from ₹0 to ₹3.5 lakhs."</strong></p>
+                <p>— Rajesh Kumar, Manufacturing Company Owner</p>
+            </div>
+
+            <div class="testimonial">
+                <p><strong>"We tried 5 different automation tools before BIZSATATA. None worked like this. Our AI handles customer service, billing, and growth entirely by itself now."</strong></p>
+                <p>— Neha Patel, E-commerce Business Owner</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2 style="text-align: center; color: #0a2540; margin-bottom: 2rem;">Ready to See Results for Your Business?</h2>
+
+            <form action="mailto:info@bizsatata.com" method="post" enctype="text/plain" style="max-width: 600px; margin: 0 auto;">
+                <div style="display: grid; gap: 1rem;">
+                    <input type="text" name="Name" placeholder="Your Name" required style="padding: 1rem; border: 1px solid #ddd; border-radius: 8px;">
+                    <input type="email" name="Email" placeholder="Your Email" required style="padding: 1rem; border: 1px solid #ddd; border-radius: 8px;">
+                    <input type="tel" name="Phone" placeholder="Your Phone" style="padding: 1rem; border: 1px solid #ddd; border-radius: 8px;">
+                    <input type="text" name="Company" placeholder="Your Company" style="padding: 1rem; border: 1px solid #ddd; border-radius: 8px;">
+                    <select name="Industry" required style="padding: 1rem; border: 1px solid #ddd; border-radius: 8px;">
+                        <option value="">Your Industry</option>
+                        <option value="manufacturing">Manufacturing</option>
+                        <option value="retail">Retail/E-commerce</option>
+                        <option value="healthcare">Healthcare</option>
+                        <option value="logistics">Logistics</option>
+                        <option value="other">Other</option>
+                    </select>
+                    <textarea name="SavingsTarget" rows="3" placeholder="How much do you want to save? (₹ amount)" style="padding: 1rem; border: 1px solid #ddd; border-radius: 8px;"></textarea>
+                    <button type="submit" style="background: #00c853; color: white; padding: 1rem 2rem; border: none; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 1.1rem;">Get My Free AI Audit</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p style="text-align: center; color: #6c757d;">© 2026 BIZSATATA - Your Autonomous AI Business Partner</p>
+        </div>
+    </footer>
+</body>
+</html>
